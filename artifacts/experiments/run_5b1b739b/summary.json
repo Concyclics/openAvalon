@@ -1,0 +1,80 @@
+{
+  "run_id": "run_5b1b739b",
+  "games_completed": 1,
+  "winner_breakdown": {
+    "good": 1
+  },
+  "avg_rounds": 3,
+  "avg_events": 89,
+  "avg_invocations": 41,
+  "avg_invocation_ms": 3142.163,
+  "avg_total_game_ms": 130098.024,
+  "fallback_rate": 0.0,
+  "invalid_action_rate": 0.0,
+  "top_hotspots": [
+    {
+      "module": "game.advance_agents",
+      "avg_ms": 130065.939
+    },
+    {
+      "module": "agent.decide.total",
+      "avg_ms": 3159.653
+    },
+    {
+      "module": "llm.provider.complete",
+      "avg_ms": 3142.146
+    }
+  ],
+  "sample_games": [
+    {
+      "game_id": "game_831b71fc",
+      "room_id": "room_cc0344ce",
+      "winner": "good",
+      "rounds_played": 3,
+      "event_count": 89,
+      "invocation_count": 41,
+      "fallback_count": 0,
+      "avg_invocation_ms": 3142.163,
+      "total_game_ms": 130098.024,
+      "perf_json": {
+        "event.emit": {
+          "count": 89,
+          "avg_ms": 1.433,
+          "max_ms": 2.708,
+          "p95_ms": 1.809
+        },
+        "visibility.build_game_stage": {
+          "count": 41,
+          "avg_ms": 4.087,
+          "max_ms": 5.938,
+          "p95_ms": 5.219
+        },
+        "agent.build_input": {
+          "count": 41,
+          "avg_ms": 7.069,
+          "max_ms": 9.351,
+          "p95_ms": 8.54
+        },
+        "llm.provider.complete": {
+          "count": 41,
+          "avg_ms": 3142.146,
+          "max_ms": 5666.7,
+          "p95_ms": 5113.255
+        },
+        "agent.decide.total": {
+          "count": 41,
+          "avg_ms": 3159.653,
+          "max_ms": 5679.326,
+          "p95_ms": 5127.024
+        },
+        "game.advance_agents": {
+          "count": 1,
+          "avg_ms": 130065.939,
+          "max_ms": 130065.939,
+          "p95_ms": 130065.939
+        }
+      },
+      "issue_flags_json": []
+    }
+  ]
+}

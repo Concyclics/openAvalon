@@ -1,0 +1,66 @@
+Metadata-Version: 2.4
+Name: openavalon
+Version: 0.1.0
+Summary: AI Avalon realtime prototype
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn>=0.30.0
+Requires-Dist: sqlalchemy>=2.0.0
+Requires-Dist: pydantic>=2.7.0
+Requires-Dist: pydantic-settings>=2.3.0
+Requires-Dist: streamlit>=1.40.0
+Requires-Dist: requests>=2.32.0
+Requires-Dist: plotly>=5.24.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: python-multipart>=0.0.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2.0; extra == "dev"
+
+# openAvalon
+
+Avalon Agent Arena prototype built with FastAPI, WebSocket, SQLite, and Streamlit.
+
+## Stack
+
+- Backend: FastAPI + SQLAlchemy + SQLite
+- Realtime: FastAPI WebSocket room broker
+- Frontend: Streamlit multipage prototype
+- Tests: pytest
+
+## Quick Start
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .
+```
+
+Run the backend:
+
+```bash
+uvicorn app.main:app --reload --app-dir backend
+```
+
+Run the Streamlit prototype:
+
+```bash
+streamlit run frontend/streamlit_app/Home.py
+```
+
+Run tests:
+
+```bash
+pytest
+```
+
+## MVP Features
+
+- Room creation, joining, and ready state
+- Avalon state machine from lobby to game over
+- Human and AI players in the same room
+- Public, player, spectator, and god views
+- Event log persistence and replay endpoint
+- Streamlit pages for lobby, stage, private player view, god view, and agent console
+
+See [architecture overview](/home/chenhan/openAvalon/docs/architecture/overview.md) and [API notes](/home/chenhan/openAvalon/docs/api/endpoints.md) for details.

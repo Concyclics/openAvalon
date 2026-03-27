@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-03-27T17:43:57.582811+00:00",
+  "llm_base_url": "http://127.0.0.1:8000/v1",
+  "llm_model": "Qwen/Qwen3.5-4B",
+  "backend_port": "8010",
+  "concurrency_mode": "single_process_functional",
+  "sample_scale": "functional_smoke",
+  "functional_results": [
+    {
+      "name": "pytest",
+      "status": "pass",
+      "details": ".......                                                                  [100%]\n7 passed in 2.85s",
+      "artifacts": {}
+    },
+    {
+      "name": "single_game_verify",
+      "status": "pass",
+      "details": "game_id=game_8fd360d4 status=FINISHED phase=GAME_OVER winner=good event_count=89",
+      "artifacts": {
+        "path": "/home/chenhan/openAvalon/artifacts/experiments/v1_demo_eval_20260327T174136Z/functional_single_game.json"
+      }
+    },
+    {
+      "name": "batch_experiment",
+      "status": "pass",
+      "details": "games_completed=3 fallback_rate=0.0 invalid_action_rate=0.0",
+      "artifacts": {
+        "path": "/home/chenhan/openAvalon/artifacts/experiments/v1_demo_eval_20260327T174136Z/functional_batch_summary.json"
+      }
+    }
+  ],
+  "performance": {},
+  "analysis": {
+    "agent_execution": [],
+    "system_issues": [],
+    "performance_hotspots": []
+  },
+  "conclusion": {}
+}

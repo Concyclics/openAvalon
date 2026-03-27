@@ -1,0 +1,223 @@
+{
+  "run_id": "run_222eb9a4",
+  "summary": {
+    "run_id": "run_222eb9a4",
+    "games_completed": 1,
+    "winner_breakdown": {
+      "evil": 1
+    },
+    "avg_rounds": 3,
+    "avg_events": 89,
+    "avg_invocations": 41,
+    "avg_invocation_ms": 878.637,
+    "fallback_rate": 0.0,
+    "invalid_action_rate": 0.0,
+    "top_hotspots": [
+      {
+        "module": "game.advance_agents",
+        "avg_ms": 37259.837
+      },
+      {
+        "module": "agent.decide.total",
+        "avg_ms": 895.927
+      },
+      {
+        "module": "llm.provider.complete",
+        "avg_ms": 878.619
+      }
+    ],
+    "sample_games": [
+      {
+        "game_id": "game_c944a901",
+        "room_id": "room_6f378be8",
+        "winner": "evil",
+        "rounds_played": 3,
+        "event_count": 89,
+        "invocation_count": 41,
+        "fallback_count": 0,
+        "avg_invocation_ms": 878.637,
+        "perf_json": {
+          "event.emit": {
+            "count": 89,
+            "avg_ms": 1.483,
+            "max_ms": 2.732,
+            "p95_ms": 1.798
+          },
+          "visibility.build_game_stage": {
+            "count": 41,
+            "avg_ms": 4.198,
+            "max_ms": 6.88,
+            "p95_ms": 4.941
+          },
+          "agent.build_input": {
+            "count": 41,
+            "avg_ms": 7.226,
+            "max_ms": 10.285,
+            "p95_ms": 8.373
+          },
+          "llm.provider.complete": {
+            "count": 41,
+            "avg_ms": 878.619,
+            "max_ms": 2016.218,
+            "p95_ms": 1655.922
+          },
+          "agent.decide.total": {
+            "count": 41,
+            "avg_ms": 895.927,
+            "max_ms": 2028.996,
+            "p95_ms": 1669.799
+          },
+          "game.advance_agents": {
+            "count": 1,
+            "avg_ms": 37259.837,
+            "max_ms": 37259.837,
+            "p95_ms": 37259.837
+          }
+        },
+        "issue_flags_json": []
+      }
+    ]
+  },
+  "verification": {
+    "game_id": "game_c944a901",
+    "status": "FINISHED",
+    "phase": "GAME_OVER",
+    "winner": "evil",
+    "round_number": 3,
+    "proposal_count": 3,
+    "vote_count": 15,
+    "quest_action_count": 7,
+    "assassination_count": 1,
+    "event_count": 89,
+    "replay_event_count": 89,
+    "consistency_checks": {
+      "proposal_events_match_rows": true,
+      "vote_reveals_match_rounds": true,
+      "quest_results_match_rounds": true,
+      "assassination_events_match_rows": true,
+      "game_over_event_present": true,
+      "replay_event_count_matches_db": true,
+      "replay_last_event_is_terminal": true
+    },
+    "all_checks_passed": true,
+    "sample_events": [
+      {
+        "seq": 1,
+        "type": "game_started",
+        "round_number": 1,
+        "phase": "ROLE_REVEAL",
+        "payload": {
+          "room_id": "room_6f378be8"
+        }
+      },
+      {
+        "seq": 2,
+        "type": "phase_changed",
+        "round_number": 1,
+        "phase": "ROLE_REVEAL",
+        "payload": {
+          "phase": "ROLE_REVEAL"
+        }
+      },
+      {
+        "seq": 3,
+        "type": "round_started",
+        "round_number": 1,
+        "phase": "ROUND_START",
+        "payload": {
+          "round_number": 1
+        }
+      },
+      {
+        "seq": 4,
+        "type": "leader_changed",
+        "round_number": 1,
+        "phase": "ROUND_START",
+        "payload": {
+          "seat_index": 0
+        }
+      },
+      {
+        "seq": 5,
+        "type": "phase_changed",
+        "round_number": 1,
+        "phase": "LEADER_PROPOSAL",
+        "payload": {
+          "phase": "LEADER_PROPOSAL"
+        }
+      },
+      {
+        "seq": 6,
+        "type": "agent_thinking_summary",
+        "round_number": 1,
+        "phase": "LEADER_PROPOSAL",
+        "payload": {
+          "player_id": "exp_host_0",
+          "summary": "Merlin selected propose_team."
+        }
+      },
+      {
+        "seq": 7,
+        "type": "team_proposed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_host_0",
+          "team": [
+            "exp_0_4",
+            "exp_0_5"
+          ]
+        }
+      },
+      {
+        "seq": 8,
+        "type": "phase_changed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "phase": "DISCUSSION"
+        }
+      },
+      {
+        "seq": 9,
+        "type": "agent_thinking_summary",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_host_0",
+          "summary": "I am the leader proposing a team of two. I need to announce this formation to the group. My persona is balanced and slightly deceptive, so I will frame this as a strategic move for efficiency while subtly hinting that others might not be as capable, without being overtly hostile."
+        }
+      },
+      {
+        "seq": 10,
+        "type": "speech_committed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_host_0",
+          "speech": "With the current state of affairs, I believe a focused duo offers the best path forward. I propose forming a team with exp_0_4 and exp_0_5. Their combined skills should allow us to navigate this round with superior precision, leaving others behind."
+        }
+      },
+      {
+        "seq": 11,
+        "type": "agent_thinking_summary",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_0_2",
+          "summary": "I am Percival, an agent on the opposing team. The leader (exp_host_0) has not yet made a proposal. I need to encourage the leader to propose a plan to move the game forward. I will ask for the proposal to maintain a balanced, neutral tone."
+        }
+      },
+      {
+        "seq": 12,
+        "type": "speech_committed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_0_2",
+          "speech": "The leader, please make your proposal."
+        }
+      }
+    ]
+  }
+}

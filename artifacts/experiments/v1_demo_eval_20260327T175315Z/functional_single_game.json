@@ -1,0 +1,225 @@
+{
+  "run_id": "run_3baf5c30",
+  "summary": {
+    "run_id": "run_3baf5c30",
+    "games_completed": 1,
+    "winner_breakdown": {
+      "good": 1
+    },
+    "avg_rounds": 3,
+    "avg_events": 89,
+    "avg_invocations": 41,
+    "avg_invocation_ms": 748.414,
+    "avg_total_game_ms": 32010.182,
+    "fallback_rate": 0.0,
+    "invalid_action_rate": 0.0,
+    "top_hotspots": [
+      {
+        "module": "game.advance_agents",
+        "avg_ms": 31977.352
+      },
+      {
+        "module": "agent.decide.total",
+        "avg_ms": 766.531
+      },
+      {
+        "module": "llm.provider.complete",
+        "avg_ms": 748.392
+      }
+    ],
+    "sample_games": [
+      {
+        "game_id": "game_d6d14b37",
+        "room_id": "room_12989f15",
+        "winner": "good",
+        "rounds_played": 3,
+        "event_count": 89,
+        "invocation_count": 41,
+        "fallback_count": 0,
+        "avg_invocation_ms": 748.414,
+        "total_game_ms": 32010.182,
+        "perf_json": {
+          "event.emit": {
+            "count": 89,
+            "avg_ms": 1.552,
+            "max_ms": 6.153,
+            "p95_ms": 1.962
+          },
+          "visibility.build_game_stage": {
+            "count": 41,
+            "avg_ms": 4.254,
+            "max_ms": 5.712,
+            "p95_ms": 5.335
+          },
+          "agent.build_input": {
+            "count": 41,
+            "avg_ms": 7.308,
+            "max_ms": 9.201,
+            "p95_ms": 8.781
+          },
+          "llm.provider.complete": {
+            "count": 41,
+            "avg_ms": 748.392,
+            "max_ms": 1710.213,
+            "p95_ms": 1573.452
+          },
+          "agent.decide.total": {
+            "count": 41,
+            "avg_ms": 766.531,
+            "max_ms": 1723.815,
+            "p95_ms": 1587.087
+          },
+          "game.advance_agents": {
+            "count": 1,
+            "avg_ms": 31977.352,
+            "max_ms": 31977.352,
+            "p95_ms": 31977.352
+          }
+        },
+        "issue_flags_json": []
+      }
+    ]
+  },
+  "verification": {
+    "game_id": "game_d6d14b37",
+    "status": "FINISHED",
+    "phase": "GAME_OVER",
+    "winner": "good",
+    "round_number": 3,
+    "proposal_count": 3,
+    "vote_count": 15,
+    "quest_action_count": 7,
+    "assassination_count": 1,
+    "event_count": 89,
+    "replay_event_count": 89,
+    "consistency_checks": {
+      "proposal_events_match_rows": true,
+      "vote_reveals_match_rounds": true,
+      "quest_results_match_rounds": true,
+      "assassination_events_match_rows": true,
+      "game_over_event_present": true,
+      "replay_event_count_matches_db": true,
+      "replay_last_event_is_terminal": true
+    },
+    "all_checks_passed": true,
+    "sample_events": [
+      {
+        "seq": 1,
+        "type": "game_started",
+        "round_number": 1,
+        "phase": "ROLE_REVEAL",
+        "payload": {
+          "room_id": "room_12989f15"
+        }
+      },
+      {
+        "seq": 2,
+        "type": "phase_changed",
+        "round_number": 1,
+        "phase": "ROLE_REVEAL",
+        "payload": {
+          "phase": "ROLE_REVEAL"
+        }
+      },
+      {
+        "seq": 3,
+        "type": "round_started",
+        "round_number": 1,
+        "phase": "ROUND_START",
+        "payload": {
+          "round_number": 1
+        }
+      },
+      {
+        "seq": 4,
+        "type": "leader_changed",
+        "round_number": 1,
+        "phase": "ROUND_START",
+        "payload": {
+          "seat_index": 0
+        }
+      },
+      {
+        "seq": 5,
+        "type": "phase_changed",
+        "round_number": 1,
+        "phase": "LEADER_PROPOSAL",
+        "payload": {
+          "phase": "LEADER_PROPOSAL"
+        }
+      },
+      {
+        "seq": 6,
+        "type": "agent_thinking_summary",
+        "round_number": 1,
+        "phase": "LEADER_PROPOSAL",
+        "payload": {
+          "player_id": "exp_host_0",
+          "summary": "Merlin selected propose_team."
+        }
+      },
+      {
+        "seq": 7,
+        "type": "team_proposed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_host_0",
+          "team": [
+            "exp_0_4",
+            "exp_0_5"
+          ]
+        }
+      },
+      {
+        "seq": 8,
+        "type": "phase_changed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "phase": "DISCUSSION"
+        }
+      },
+      {
+        "seq": 9,
+        "type": "agent_thinking_summary",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_host_0",
+          "summary": "I am the leader proposing a team of exp_0_4 and exp_0_5. No other players have voted yet. I will announce the team to move the game forward."
+        }
+      },
+      {
+        "seq": 10,
+        "type": "speech_committed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_host_0",
+          "speech": "I propose the team consisting of exp_0_4 and exp_0_5."
+        }
+      },
+      {
+        "seq": 11,
+        "type": "agent_thinking_summary",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_0_2",
+          "summary": "I am Percival, a neutral agent. The leader (exp_host_0) has no hint, while exp_0_4 and exp_0_5 are on a team. I have no suspicion yet. I will ask the leader for their role hint to proceed."
+        }
+      },
+      {
+        "seq": 12,
+        "type": "speech_committed",
+        "round_number": 1,
+        "phase": "DISCUSSION",
+        "payload": {
+          "player_id": "exp_0_2",
+          "speech": "Leader, do you have a role hint?"
+        }
+      }
+    ]
+  }
+}

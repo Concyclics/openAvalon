@@ -1,0 +1,65 @@
+{
+  "report_version": "v1",
+  "generated_at_utc": "2026-03-27T00:00:00Z",
+  "environment": {
+    "backend_port": 8010,
+    "llm_base_url": "http://localhost:8000/v1",
+    "models_status_code": 200,
+    "health_status_code": 200
+  },
+  "verification": {
+    "pytest": "4 passed",
+    "real_model_sample_calls": 3
+  },
+  "sample_call_metrics": {
+    "http_success_rate": 1.0,
+    "json_parse_rate": 1.0,
+    "semantic_valid_rate": 0.0,
+    "avg_duration_ms": 2996.151,
+    "min_duration_ms": 757.954,
+    "max_duration_ms": 7306.16
+  },
+  "sample_outputs": [
+    {
+      "duration_ms": 924.338,
+      "parsed_action": {
+        "type": "vote",
+        "value": "p1"
+      },
+      "reasoning_trace": "Player p3 is voting. Proposal team is p1, p2. p3 votes for p1."
+    },
+    {
+      "duration_ms": 7306.16,
+      "parsed_action": {
+        "type": "vote",
+        "value": "p1"
+      },
+      "reasoning_trace": "Player p3 is voting. Proposal team is p1, p2. p3 votes for p1."
+    },
+    {
+      "duration_ms": 757.954,
+      "parsed_action": {
+        "type": "vote",
+        "value": "p1"
+      },
+      "reasoning_trace": "Player p3 is voting. Proposal team is p1, p2. p3 votes for p1."
+    }
+  ],
+  "fixed_issues": [
+    "Recursive auto-advance causing RecursionError during all-agent runs",
+    "Naive UTC timestamp usage",
+    "SQLite stability via WAL and connection timeout",
+    "Frontend/backend port conflict with local sglang"
+  ],
+  "open_issues": [
+    "Real full-game batch experiments remain too slow for a trustworthy 100+ baseline in the current session",
+    "Model often returns syntactically valid but semantically invalid Avalon actions",
+    "Experiment progress is not persisted incrementally enough for live introspection"
+  ],
+  "hotspots": [
+    "llm.provider.complete",
+    "game.advance_agents",
+    "visibility.build_game_stage",
+    "event.emit"
+  ]
+}
